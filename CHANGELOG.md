@@ -6,6 +6,21 @@ the configuration format; such changes are listed here).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-06
+
+### Changed
+
+- Dependencies updated. Web client: MapLibre GL JS 6.16 → 6.20 (fixes clicks on iOS, blank
+  `vertical-perspective` views above zoom 16, and sanitises attribution and TileJSON text), Vite 8.4,
+  Zustand 5.1. Python (lock file): FastAPI 0.165, httpx 0.29, dask 2026.11, pydantic 2.14.4,
+  h5netcdf 1.8.3, eccodes 2.50.1. The committed web client in `src/geoloupe/static` is rebuilt.
+- Container image workflow: Docker's build actions moved to their new major versions (Node 24).
+
+### Security
+
+- Development-only dependencies of the web client (through ESLint): `cross-spawn` 7.1.2 (command
+  injection on Windows) and `minimatch` 11.0.10. Neither is part of the package or the image.
+
 ## [0.4.0] - 2026-11-14
 
 ### Added
@@ -197,7 +212,8 @@ First public version.
 - The gallery: ERA5, Copernicus DEM, Sentinel-2 (STAC), ESA WorldCover, a CMIP6 climate model ocean,
   NOAA stations and Natural Earth overlays, all read live from public archives.
 
-[Unreleased]: https://github.com/salmanmohebi/geoloupe/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/salmanmohebi/geoloupe/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/salmanmohebi/geoloupe/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/salmanmohebi/geoloupe/compare/v0.3.3...v0.4.0
 [0.3.3]: https://github.com/salmanmohebi/geoloupe/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/salmanmohebi/geoloupe/compare/v0.3.1...v0.3.2
